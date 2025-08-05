@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="tcTnRUwLcEyOcFy4P3Zvlw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="admin.shopify.com/store/rpa-ecommerce/products/10278167675207" DesignTimeRectangle="1175, 571, 16, 16" ElementType="Icon" FullSelectorArgument="&lt;webctrl parentid='AppFrameScrollable' tag='S-INTERNAL-ICON' type='search' /&gt;&lt;webctrl shadowhostid='' tag='svg' /&gt;" Guid="d3c5eb83-cc46-4eff-9b61-74a376b12a49" ScopeSelectorArgument="&lt;html app='msedge.exe' title='rpa-ecommerce · Produkty · T shirt · Shopify' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="a5950865287377a3150a8504b4e6bf9f.png" xmlns="">0V4OVghGiw0CfuHEnHZ-pwA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

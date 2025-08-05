@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FhGMslfvbUi7vKmubGdLOw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="admin.shopify.com/store/rpa-ecommerce/products/new" DesignTimeRectangle="819, 621, 77, 16" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Prześlij nowe' parentid='AppFrameScrollable' tag='SPAN' /&gt;" Guid="110a8238-76fe-4848-8f8c-e00cc3b5ff72" ScopeSelectorArgument="&lt;html app='msedge.exe' title='rpa-ecommerce · Produkty · Dodaj produkt · Shopify' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="811, 617, 93, 24" ElementType="Button" FullSelectorArgument="&lt;webctrl parentid='AppFrameScrollable' tag='BUTTON' type='button' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='AppFrameScrollable' tag='BUTTON' type='button' class='Polaris-Button Polaris-Button--pressable Polaris-Button--variantSecondary Polaris-Button--sizeMicro Polaris-Button--textAlignCenter' aaname='Prześlij nowe' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Prześlij nowe' /&gt;" Guid="64d0c588-4eaa-455d-9f75-3477d48bf5ef" SearchSteps="Selector, FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2a7aafb015d926c858bd5971cd567093.png" xmlns="">0117uhgAaRE6BD_Ewa5ya-g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

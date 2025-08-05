@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="zXKSP9HfJEyLIaM7nsvLTQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="admin.shopify.com/store/rpa-ecommerce/products/new" DesignTimeRectangle="608, 703, 262, 28" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='Dodaj opcje, takie jak rozmiar lub kolor' parentid='AppFrameScrollable' tag='BUTTON' type='button' class='Polaris-Button Polaris-Button--pressable Polaris-Button--variantTertiary Polaris-Button--sizeMedium Polaris-Button--textAlignCenter Polaris-Button--iconWithText' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Dodaj opcje, takie jak rozmiar lub kolor' /&gt;" Guid="f53b3ce0-468e-4f18-b11c-0489c8a143e5" ScopeSelectorArgument="&lt;html app='msedge.exe' title='rpa-ecommerce · Produkty · Dodaj produkt · Shopify' /&gt;" SearchSteps="FuzzySelector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="636, 709, 222, 16" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Dodaj opcje, takie jak rozmiar lub kolor' parentid='AppFrameScrollable' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Dodaj opcje, takie jak rozmiar lub kolor' parentid='AppFrameScrollable' tag='SPAN' type='' class='Polaris-Text--root Polaris-Text--bodySm Polaris-Text--medium' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Dodaj opcje, takie jak rozmiar lub kolor' /&gt;" Guid="37a02e03-cb5a-4dc4-8776-9a6fcad281fc" SearchSteps="Selector, FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="96c05ede42580f01294c1a20b73a71f1.png" xmlns="">0JUJQI7yiIEi5W60xplhUCA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">InjectJsScript</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

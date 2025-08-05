@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VlpMcU0u4kuOya88DKyVBA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="admin.shopify.com/store/rpa-ecommerce/products/10278167675207" DesignTimeRectangle="648, 601, 569, 28" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id=':rq3:' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id=':rq3:' tag='INPUT' type='text' class='Polaris-TextField__Input Polaris-TextField__Input--hasClearButton' placeholder='Szukaj' aaname='Szukaj' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="3e984b15-52b4-490f-9ad7-5326b88e1f53" ScopeSelectorArgument="&lt;html app='msedge.exe' title='rpa-ecommerce · Produkty · T shirt · Shopify' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1169, 571, 36, 16" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Anuluj' parentid='AppFrameScrollable' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Anuluj' parentid='AppFrameScrollable' tag='SPAN' type='' class='Polaris-Text--root Polaris-Text--bodySm Polaris-Text--medium' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Anuluj' /&gt;" Guid="b2752d89-f8bc-4d9a-9769-c575dde2779c" SearchSteps="Selector, FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8a96e3f205ecce23280342a08000dba5.png" xmlns="">0JF56jaGDX0iNArCYT-Pyrg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Koszt za pozycję",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "F0Dp_WH7aE6uNFhA3MbD-w",
+  "Reference": "t9abKaAJZkSt2XHEiwb6IQ/F0Dp_WH7aE6uNFhA3MbD-w",
+  "ParentRef": "t9abKaAJZkSt2XHEiwb6IQ/0xewJTz9g0WugUs_JDUd9Q",
+  "Created": "2025-07-29T12:02:43.5658669Z",
+  "Updated": "2025-07-29T12:02:43.5658669Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

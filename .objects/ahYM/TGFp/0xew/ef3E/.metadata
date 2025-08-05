@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Kategoria",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "ef3E00AJCE6p1nnrhpy93A",
+  "Reference": "t9abKaAJZkSt2XHEiwb6IQ/ef3E00AJCE6p1nnrhpy93A",
+  "ParentRef": "t9abKaAJZkSt2XHEiwb6IQ/0xewJTz9g0WugUs_JDUd9Q",
+  "Created": "2025-07-29T11:51:30.4508797Z",
+  "Updated": "2025-07-29T11:51:30.4508797Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

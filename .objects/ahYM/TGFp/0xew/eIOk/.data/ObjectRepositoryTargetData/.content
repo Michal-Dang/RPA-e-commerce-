@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="NKXaUfQ8V0y8OUOSbVGX5Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="admin.shopify.com/store/rpa-ecommerce/products" DesignTimeRectangle="1814, 205, 82, 16" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Dodaj produkt' tag='SPAN' /&gt;" Guid="e82abf70-1c8e-4423-80f9-c353aad9cfd8" ScopeSelectorArgument="&lt;html app='msedge.exe' title='rpa-ecommerce · Produkty · Shopify' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3f92cfef0046e9a2e148993eb8f6958e.png" xmlns="">0ORyjvCmxBEqgBgDsO1MwuA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

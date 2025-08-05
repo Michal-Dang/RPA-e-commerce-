@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="smRTbekSy0Wg_kwMKOnGKA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="admin.shopify.com/store/rpa-ecommerce/products/new" DesignTimeRectangle="616, 661, 125, 32" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='ShippingCardWeight' tag='INPUT' /&gt;" Guid="18d7c685-8c1a-472f-a337-5a01cda3e2fb" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='rpa-ecommerce · Produkty · Dodaj produkt · Shopify' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="616, 637, 35, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='ShippingCardWeightLabel' tag='LABEL' type='' class='Polaris-Label__Text' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Waga' /&gt;" Guid="c9b3b3dc-3a88-43cb-94e8-8b8fd8958036" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="61bd6d64b7a05cbab44f5a46185a06c4.png" xmlns="">06QhCTMTsS02gMWYkXgw19A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="iPkjScA460iyXf5T6h6cdA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="admin.shopify.com/store/rpa-ecommerce/products/new" DesignTimeRectangle="616, 343, 601, 32" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='ProductCategoryPickerId' tag='INPUT' /&gt;" Guid="47658952-f78a-4c8b-9ffd-54903a4aaeec" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='rpa-ecommerce · Produkty · Dodaj produkt · Shopify' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="616, 315, 59, 20" ElementType="Text" FullSelectorArgument="&lt;webctrl id='ProductCategoryPickerIdLabel' tag='LABEL' /&gt;" Guid="0c4912d7-dc54-4239-94dc-a41437ccfb10" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="59a59c6a7b9e5aa346963bc4c7163d81.png" xmlns="">03EKiOuAbuU6OUS_385vd9w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

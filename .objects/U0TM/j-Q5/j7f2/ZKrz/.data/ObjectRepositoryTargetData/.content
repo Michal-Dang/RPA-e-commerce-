@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GQX9gOPp1UGUJh5P6xENXw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="accounts.shopify.com/login" DesignTimeRectangle="771, 599, 362, 38" ElementType="InputBoxPassword" FullSelectorArgument="&lt;webctrl id='account_password' tag='INPUT' /&gt;" Guid="778408cc-5603-4635-a8a3-e8f22990591b" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Shopify' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="770, 574, 396, 20" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Hasło' tag='LABEL' /&gt;" Guid="7baf93f3-2910-409e-8aea-46063bccf697" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ee3470c88b415e1d1d7a5867456599d8.png" xmlns="">0cS_qIYexh0iqVXxWJBZVYw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

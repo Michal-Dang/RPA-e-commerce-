@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Dodaj opcje, takie jak …",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "LybqNM6Tn0myL4XdI5EePQ",
+  "Reference": "t9abKaAJZkSt2XHEiwb6IQ/LybqNM6Tn0myL4XdI5EePQ",
+  "ParentRef": "t9abKaAJZkSt2XHEiwb6IQ/j7f2O8weVEG_1qlzHd3xvw",
+  "Created": "2025-07-30T12:42:21.034471Z",
+  "Updated": "2025-07-30T12:42:21.034471Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

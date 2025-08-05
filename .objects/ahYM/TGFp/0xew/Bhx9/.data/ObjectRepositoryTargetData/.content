@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="385qn7not0SGHTw8C1Frbw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="admin.shopify.com/store/rpa-ecommerce/products/new" DesignTimeRectangle="214, 470, 501, 15" ElementType="InputBox" FullSelectorArgument="&lt;wnd ctrlid='1148' idx='1' /&gt;&lt;wnd ctrlid='1148' idx='1' /&gt;&lt;wnd ctrlid='1148' aaname='Nazwa pliku:' /&gt;" Guid="83eaecde-8bc4-493e-8b76-792778b20fde" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='#32770' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="57c8385d1cbd96ddcce52e7bd3416637.png" xmlns="">0dKlnE01Df0uSqcgrnyLc1Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

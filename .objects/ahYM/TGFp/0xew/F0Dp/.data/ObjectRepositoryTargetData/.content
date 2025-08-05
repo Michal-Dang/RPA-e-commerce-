@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ed2mPYUZF0Chir5l9rPY9g" Reference="t9abKaAJZkSt2XHEiwb6IQ/F0Dp_WH7aE6uNFhA3MbD-w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="admin.shopify.com/store/rpa-ecommerce/products/new" DesignTimeRectangle="616, 471, 154, 32" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id=':r55:' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id=':r55:' tag='INPUT' type='text' class='Polaris-TextField__Input Polaris-TextField__Input--suffixed' placeholder='0,00' aaname='Koszt za pozycję' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="7ab52315-c92a-41f7-a2a1-747c1a3ca2c2" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='rpa-ecommerce · Produkty · Dodaj produkt · Shopify' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="616, 447, 105, 20" ElementType="Text" FullSelectorArgument="&lt;webctrl class='Polaris-Label__Text' css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;label' idx='3' parentid='AppFrameScrollable' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl class='Polaris-Label__Text' type='' aaname='' parentid='AppFrameScrollable' tag='LABEL' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' check:innerText='Koszt za pozycję' /&gt;" Guid="e72bc563-2b2f-4aa4-8d61-d6877046e127" SearchSteps="Selector, FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4cbeeba6837d3c6a73219fd2e5aa25fe.png" xmlns="">02VRFRIp5fka6RVGe8jFhHA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

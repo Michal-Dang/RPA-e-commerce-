@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge rpa-ecommerce · Strona główna · Shopify",
+  "Type": "Screen",
+  "Id": "0xewJTz9g0WugUs_JDUd9Q",
+  "Reference": "t9abKaAJZkSt2XHEiwb6IQ/0xewJTz9g0WugUs_JDUd9Q",
+  "ParentRef": "t9abKaAJZkSt2XHEiwb6IQ/TGFpdb0MMU2MmwkwA2oukw",
+  "Created": "2025-07-29T11:12:25.5834035Z",
+  "Updated": "2025-07-29T11:12:25.5834035Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
